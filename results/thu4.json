@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Áp dụng đổi phong cách FDA (offline copies=1, apply_to=synth) kết hợp fliplr 0.5 để giảm domain gap màu sắc giữa ảnh mô phỏng và ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 642,
+  "labels": "a4a05ce20f1a",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 6,
+        "fp": 9,
+        "ap50": 32.9,
+        "recall": 27.3,
+        "precision": 40.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 66,
+        "fp": 17,
+        "ap50": 65.8,
+        "recall": 60.6,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 131,
+        "tp": 72,
+        "fp": 26,
+        "ap50": 49.3,
+        "recall": 55.0,
+        "precision": 73.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

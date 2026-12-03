@@ -1,0 +1,10 @@
+{
+    "note": "Bật lật ngang ngẫu nhiên (fliplr 0.5) trên nền cấu hình thu2 (30 ảnh thật + 100 ảnh mô phỏng) để đo riêng tác động của augmentation đơn giản.",
+    "real": 1,
+    "synth": { "count": 100 },
+    "augment": { "fliplr": 0.5 },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}

@@ -1,0 +1,10 @@
+{
+    "note": "Áp dụng đổi phong cách FDA (offline copies=1, apply_to=synth) kết hợp fliplr 0.5 để giảm domain gap màu sắc giữa ảnh mô phỏng và ảnh thật.",
+    "real": 1,
+    "synth": { "count": 100 },
+    "augment": { "fliplr": 0.5 },
+    "offline": { "copies": 1, "style": "fda", "apply_to": "synth" },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}
